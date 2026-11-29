@@ -48,6 +48,8 @@ A curated list of awesome Diffusion notebooks, tools, software, tutorials and re
 * [chaiNNer](https://github.com/joeyballentine/chaiNNer) - A flowchart/node-based image processing GUI aimed at making chaining image processing tasks (especially those done by neural networks) easy, intuitive, and customizable.
 * [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - Route image-generation prompts to 30+ models (DALL-E, Stable Diffusion, Flux, Midjourney) through a single CLI and MCP interface
 * [ImageLoom](https://github.com/elapen/imageloom) - Local image studio for Mac on stable-diffusion.cpp: chat-style generation, brush-mask editing, Real-ESRGAN upscaling and PNG/WebP/SVG export
+* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Open-source desktop app for macOS, Windows and Linux that runs SDXL-Lightning, SDXL, SD 1.5/2.1 and Z-Image-Turbo locally on stable-diffusion.cpp, with text-to-image, image-to-image and live step previews
+* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - Open-source iPhone and Android app that runs Stable Diffusion models on the phone, with Core ML on iOS and NPU acceleration on Snapdragon
 
 
 ## Benchmarks

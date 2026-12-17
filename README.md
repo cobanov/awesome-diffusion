@@ -46,6 +46,7 @@ A curated list of awesome Diffusion notebooks, tools, software, tutorials and re
 * [discoart](https://github.com/jina-ai/discoart) - Create Disco Diffusion artworks in one line
 * [Gigapixel AI](https://www.topazlabs.com/gigapixel-ai) - description will be defined
 * [chaiNNer](https://github.com/joeyballentine/chaiNNer) - A flowchart/node-based image processing GUI aimed at making chaining image processing tasks (especially those done by neural networks) easy, intuitive, and customizable.
+* [SpokesX](https://www.spokesx.com/) - AI video creation and marketing workspace combining reusable AIGC spokesperson actors with prompt-based Seedance, Veo, and Nano Banana 2 video/image generation, upfront credit quotes, human pre-publish review, and 11 free no-login browser planning, WebVTT/SRT caption, and multilingual localization tools ([/tools](https://www.spokesx.com/tools)).
 * [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - Route image-generation prompts to 30+ models (DALL-E, Stable Diffusion, Flux, Midjourney) through a single CLI and MCP interface
 * [ImageLoom](https://github.com/elapen/imageloom) - Local image studio for Mac on stable-diffusion.cpp: chat-style generation, brush-mask editing, Real-ESRGAN upscaling and PNG/WebP/SVG export
 * [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Open-source desktop app for macOS, Windows and Linux that runs SDXL-Lightning, SDXL, SD 1.5/2.1 and Z-Image-Turbo locally on stable-diffusion.cpp, with text-to-image, image-to-image and live step previews

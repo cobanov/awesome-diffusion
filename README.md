@@ -51,6 +51,7 @@ A curated list of awesome Diffusion notebooks, tools, software, tutorials and re
 * [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Open-source desktop app for macOS, Windows and Linux that runs SDXL-Lightning, SDXL, SD 1.5/2.1 and Z-Image-Turbo locally on stable-diffusion.cpp, with text-to-image, image-to-image and live step previews
 * [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - Open-source iPhone and Android app that runs Stable Diffusion models on the phone, with Core ML on iOS and NPU acceleration on Snapdragon
 * [Atlas Cloud](https://www.atlascloud.ai/) - Hosted API for image and video generation models (Seedream, Flux, Wan, etc.) plus LLMs, with an OpenAI-compatible endpoint
+* [Jopa](https://github.com/Vovala14/Jopa) - Browser studio for ComfyUI that turns workflows exported in API format into simple forms for image and video, running on your own ComfyUI server
 
 
 ## Benchmarks
